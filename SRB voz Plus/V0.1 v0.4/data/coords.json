@@ -1,0 +1,2471 @@
+{
+  "version": "v0.3",
+  "note": "仅包含通过工具核验的 Wikipedia/Wikidata 坐标；其余站点可通过左侧“导入完整坐标 CSV/JSON”按钮补充。precision=station 为精确站房坐标，city/area 为所在城镇中心坐标。",
+  "total_stations": 431,
+  "verified_coords_count": 49,
+  "tier_labels": {
+    "1": "总站",
+    "2": "大型站点",
+    "3": "普通站点",
+    "4": "小型站点"
+  },
+  "tier_rules": {
+    "1": "国家级/干线核心总站",
+    "2": "≥3 条干线交汇或每日 ≥28 班车次",
+    "3": "2 条干线交汇或每日 8–27 班车次",
+    "4": "其余普通小站 / 乘降所 / 通过站"
+  },
+  "coords": {
+    "beograd-centar": {
+      "lat": 44.79361,
+      "lng": 20.45389,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Belgrade_Centre_Railway_Station"
+    },
+    "novi-beograd": {
+      "lat": 44.80722,
+      "lng": 20.41833,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Novi_Beograd_railway_station"
+    },
+    "karadordev-park": {
+      "lat": 44.79306,
+      "lng": 20.46528,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Kara%C4%91or%C4%91e%27s_Park_railway_station"
+    },
+    "vukov-spomenik": {
+      "lat": 44.80522,
+      "lng": 20.47734,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Vukov_Spomenik_railway_station"
+    },
+    "pancevacki-most": {
+      "lat": 44.82806,
+      "lng": 20.49194,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Pan%C4%8Devo_Bridge"
+    },
+    "krnjaca-most": {
+      "lat": 44.84,
+      "lng": 20.49694,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Krnja%C4%8Da_Bridge_railway_station"
+    },
+    "krnjaca": {
+      "lat": 44.84806,
+      "lng": 20.50611,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Krnja%C4%8Da_railway_station"
+    },
+    "sebes": {
+      "lat": 44.86111,
+      "lng": 20.51944,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Sebe%C5%A1_railway_station"
+    },
+    "ovca": {
+      "lat": 44.87611,
+      "lng": 20.545,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Ov%C4%8Da_railway_station"
+    },
+    "novi-sad": {
+      "lat": 45.26556,
+      "lng": 19.82944,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Novi_Sad_railway_station"
+    },
+    "nis": {
+      "lat": 43.31667,
+      "lng": 21.87694,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Ni%C5%A1_railway_station"
+    },
+    "beska": {
+      "lat": 45.16972,
+      "lng": 20.07972,
+      "precision": "area",
+      "source": "https://en.wikipedia.org/wiki/Be%C5%A1ka_Bridge"
+    },
+    "subotica": {
+      "lat": 46.10207,
+      "lng": 19.67019,
+      "precision": "station",
+      "source": "https://www.wikidata.org/wiki/Q12751719"
+    },
+    "sombor": {
+      "lat": 45.78333,
+      "lng": 19.11667,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Sombor"
+    },
+    "kraljevo": {
+      "lat": 43.72361,
+      "lng": 20.6875,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Kraljevo"
+    },
+    "lapovo": {
+      "lat": 44.18333,
+      "lng": 21.1,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Lapovo"
+    },
+    "ruma": {
+      "lat": 45.0,
+      "lng": 19.83333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Ruma"
+    },
+    "zajecar": {
+      "lat": 43.91667,
+      "lng": 22.3,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Zaje%C4%8Dar"
+    },
+    "vrsac": {
+      "lat": 45.12056,
+      "lng": 21.29694,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Vr%C5%A1ac"
+    },
+    "zrenjanin": {
+      "lat": 45.38333,
+      "lng": 20.38167,
+      "precision": "city",
+      "source": "https://sco.wikipedia.org/wiki/Zrenjanin"
+    },
+    "kikinda": {
+      "lat": 45.83333,
+      "lng": 20.45,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Kikinda"
+    },
+    "valjevo": {
+      "lat": 44.26667,
+      "lng": 19.88333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Valjevo"
+    },
+    "pozega": {
+      "lat": 43.84611,
+      "lng": 20.03556,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Po%C5%BEega,_Serbia"
+    },
+    "uzice": {
+      "lat": 43.85,
+      "lng": 19.85,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/U%C5%BEice"
+    },
+    "leskovac": {
+      "lat": 43.0,
+      "lng": 21.95,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Leskovac"
+    },
+    "sremska-mitrovica": {
+      "lat": 44.97,
+      "lng": 19.6125,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Sremska_Mitrovica"
+    },
+    "sid": {
+      "lat": 45.11667,
+      "lng": 19.23333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/%C5%A0id"
+    },
+    "bogojevo": {
+      "lat": 45.53333,
+      "lng": 19.13333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Bogojevo"
+    },
+    "pancevo-glavna-stanica": {
+      "lat": 44.87056,
+      "lng": 20.64028,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Pan%C4%8Devo"
+    },
+    "prijepolje": {
+      "lat": 43.36972,
+      "lng": 19.63778,
+      "precision": "city",
+      "source": "https://sh.wikipedia.org/wiki/Prijepolje"
+    },
+    "loznica": {
+      "lat": 44.53333,
+      "lng": 19.22583,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Loznica"
+    },
+    "sabac": {
+      "lat": 44.75,
+      "lng": 19.7,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/%C5%A0abac"
+    },
+    "bor": {
+      "lat": 44.08333,
+      "lng": 22.1,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Bor,_Serbia"
+    },
+    "jagodina": {
+      "lat": 43.96667,
+      "lng": 21.25,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Jagodina"
+    },
+    "paracin": {
+      "lat": 43.86667,
+      "lng": 21.41667,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Para%C4%87in"
+    },
+    "mladenovac": {
+      "lat": 44.43333,
+      "lng": 20.7,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Mladenovac"
+    },
+    "stara-pazova": {
+      "lat": 44.98278,
+      "lng": 20.15639,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Stara_Pazova"
+    },
+    "backa-topola": {
+      "lat": 45.80889,
+      "lng": 19.635,
+      "precision": "city",
+      "source": "https://sh.wikipedia.org/wiki/Ba%C4%8Dka_Topola"
+    },
+    "vrbas-nova": {
+      "lat": 45.56944,
+      "lng": 19.63778,
+      "precision": "city",
+      "source": "https://sh.wikipedia.org/wiki/Vrbas"
+    },
+    "senta": {
+      "lat": 45.93139,
+      "lng": 20.09,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Senta"
+    },
+    "szeged": {
+      "lat": 46.24,
+      "lng": 20.14,
+      "precision": "station",
+      "source": "https://www.wikidata.org/wiki/Q1295359"
+    },
+    "bar": {
+      "lat": 42.0874,
+      "lng": 19.1052,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Bar_railway_station"
+    },
+    "bijelo-polje": {
+      "lat": 43.05444,
+      "lng": 19.76944,
+      "precision": "station",
+      "source": "https://sr.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%91%D0%B8%D1%98%D0%B5%D0%BB%D0%BE_%D0%9F%D0%BE%D1%99%D0%B5"
+    },
+    "indija": {
+      "lat": 45.05,
+      "lng": 20.08333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/In%C4%91ija"
+    },
+    "smederevo": {
+      "lat": 44.66667,
+      "lng": 20.93333,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Smederevo"
+    },
+    "velika-plana": {
+      "lat": 44.33402,
+      "lng": 21.07683,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Velika_Plana"
+    },
+    "kragujevac": {
+      "lat": 44.01008,
+      "lng": 20.91719,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/Kragujevac"
+    },
+    "cacak": {
+      "lat": 43.88333,
+      "lng": 20.35,
+      "precision": "city",
+      "source": "https://en.wikipedia.org/wiki/%C4%8Ca%C4%8Dak"
+    },
+    "podgorica": {
+      "lat": 42.4325,
+      "lng": 19.2693,
+      "precision": "station",
+      "source": "https://en.wikipedia.org/wiki/Podgorica_railway_station"
+    }
+  },
+  "tiers": {
+    "adrani": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "adrovac": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "aleksa-santic": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "aleksinac": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "alibunar": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "backa-topola": {
+      "tier": 2,
+      "services": 39,
+      "corridors": 3
+    },
+    "backi-maglic": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "backi-vinogradi-ukr": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "badnjevac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "bagrdan": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "bajmok": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "baluga": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "banatski-karlovac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "banatsko-milosevo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "banatsko-milosevo-polje": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "banatsko-novo-selo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "bar": {
+      "tier": 1,
+      "services": 4,
+      "corridors": 3
+    },
+    "barajevo": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "barajevo-centar": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 1
+    },
+    "batajnica": {
+      "tier": 2,
+      "services": 57,
+      "corridors": 2
+    },
+    "batocina": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "bela-reka": {
+      "tier": 4,
+      "services": 1,
+      "corridors": 1
+    },
+    "beli-potok": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "belotince": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "beograd-centar": {
+      "tier": 1,
+      "services": 152,
+      "corridors": 8
+    },
+    "beska": {
+      "tier": 2,
+      "services": 51,
+      "corridors": 2
+    },
+    "bijelo-polje": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 3
+    },
+    "bikovo": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "bistrica-na-limu": {
+      "tier": 3,
+      "services": 7,
+      "corridors": 2
+    },
+    "bocar": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "bogaras": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "bogojevo": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "bogojevo-selo": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "bogutovacka-banja": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "bor": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "bor-teretna": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "boracko": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "borska-slatina": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "braljina": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "branesci": {
+      "tier": 2,
+      "services": 10,
+      "corridors": 3
+    },
+    "brasina": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "brestovac": {
+      "tier": 3,
+      "services": 22,
+      "corridors": 2
+    },
+    "brezonik": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "brodarevo": {
+      "tier": 2,
+      "services": 6,
+      "corridors": 3
+    },
+    "brusnik": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "brvenik": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "brzan": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "budanovci": {
+      "tier": 2,
+      "services": 8,
+      "corridors": 4
+    },
+    "bukovacki-salasi": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "bukovce": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "bukovicka-rampa": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "cacak": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "capljinac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "cerovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "cerovo-razanj": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "cicevac": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "citluk": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "coka": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "cokonjar": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "crepaja": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "crnomasnica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "crveni-krst": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "cuprija": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "cvetojevac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "debeli-lug": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "debeljaca": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "dedina": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "divci": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "dobre-strane": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "doline": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "doljevac": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 2
+    },
+    "donja-borina": {
+      "tier": 2,
+      "services": 2,
+      "corridors": 3
+    },
+    "donja-pocekovina": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "donje-zunice": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "donji-ljubes": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "dragacevo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "dragobraca": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "drazanj-sepsin": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "drenovac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "drenovacki-kik": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "dublje-macvansko": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "dunis": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "dzurovo": {
+      "tier": 4,
+      "services": 3,
+      "corridors": 1
+    },
+    "elemir": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "futog": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "gabric": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "gajdobra": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "gilje-stajaliste": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "glibovac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "glumac": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "godomin": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "golubinci": {
+      "tier": 3,
+      "services": 6,
+      "corridors": 2
+    },
+    "golubovci": {
+      "tier": 3,
+      "services": 2,
+      "corridors": 2
+    },
+    "goricani": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "gornja-koviljaca": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "gornja-vrezina": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "gornjane": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "gornje-zunice": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "gornji-breg": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "gornji-ljubes": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "grad-stalac": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "gradac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "gramada": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "grejac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "grljan": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "grosnica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "gruza": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "guberevac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "gugalj": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "hadzicevo": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "hajdukovo-staj": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "horgos": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "indija": {
+      "tier": 2,
+      "services": 69,
+      "corridors": 4
+    },
+    "iverak": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "jablanica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "jabuka": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "jadarska-straza": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "jagodina": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "jajince": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "jasenovik": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "jasikovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "jelen-do": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "josanicka-banja": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "jovanovac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "kacarevo": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "kalenici": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "karadordev-park": {
+      "tier": 2,
+      "services": 32,
+      "corridors": 2
+    },
+    "karavukovo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "kasapovac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "kaznovici": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "kijevo": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "kikinda": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "kisac": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "klenak": {
+      "tier": 2,
+      "services": 8,
+      "corridors": 4
+    },
+    "klenje": {
+      "tier": 4,
+      "services": 1,
+      "corridors": 1
+    },
+    "knezevac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "knic": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "knjazevac": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "kobisnica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "kocane": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "kolari": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "kolasin": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 3
+    },
+    "korman": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "kosevi": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "kosjeric": {
+      "tier": 2,
+      "services": 18,
+      "corridors": 3
+    },
+    "kovacevac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "kovacica": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "koviljaca": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "kragujevac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "kraljevci": {
+      "tier": 3,
+      "services": 6,
+      "corridors": 2
+    },
+    "kraljevo": {
+      "tier": 1,
+      "services": 20,
+      "corridors": 3
+    },
+    "kriveljski-most": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "kriveljski-potok": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "krnjaca": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "krnjaca-most": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "krnjevo-trnovce": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "krusevac": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "kukici": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "kukujevci-erdevik": {
+      "tier": 3,
+      "services": 18,
+      "corridors": 2
+    },
+    "kumane": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "kusadak": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "lajkovac": {
+      "tier": 2,
+      "services": 22,
+      "corridors": 3
+    },
+    "laniste": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "lapovo": {
+      "tier": 1,
+      "services": 16,
+      "corridors": 2
+    },
+    "lapovo-ranzirna": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "lapovo-varos": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "lastra": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "lazarevac": {
+      "tier": 2,
+      "services": 20,
+      "corridors": 3
+    },
+    "leskovac": {
+      "tier": 3,
+      "services": 22,
+      "corridors": 2
+    },
+    "leskovac-kolubarski": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "leskovice": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "leskovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "lesnica": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "lipe": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lipnica": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lipova": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "lipovica": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "ljubicevski-most": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "ljutovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "lovcenac-mali-idos": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 1
+    },
+    "loznica": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "loznica-fabrika": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lozno": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "lozovik-saraoci": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lucice": {
+      "tier": 4,
+      "services": 2,
+      "corridors": 1
+    },
+    "lucina": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "lugavcina": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lukavac-kolubarski": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "lukicevo": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "luzane": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "majdanpek": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "majur": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "mala-ivanca": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "mala-krsna": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "mala-plana": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "mali-izvor": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "mali-krivelj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "mali-pozarevac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "malosiste": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "markovac": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "martinci": {
+      "tier": 3,
+      "services": 18,
+      "corridors": 2
+    },
+    "mataruska-banja": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "matejevac": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "medurovo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "melenci": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "mezgraja": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "milatovac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "milavcici": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "milosevac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "milosevo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "minicevo": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "mladenovac": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "mladevo": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "mojkovac": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 3
+    },
+    "mrsac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "mrsinci": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "mrzenica": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "naumovicevo": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "negotin": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "nenadovac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "nikinci": {
+      "tier": 2,
+      "services": 8,
+      "corridors": 4
+    },
+    "nikolinci": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "nis": {
+      "tier": 1,
+      "services": 38,
+      "corridors": 3
+    },
+    "nisevac": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "nova-pazova": {
+      "tier": 2,
+      "services": 71,
+      "corridors": 2
+    },
+    "novi-becej": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "novi-beograd": {
+      "tier": 2,
+      "services": 2,
+      "corridors": 3
+    },
+    "novi-sad": {
+      "tier": 1,
+      "services": 2,
+      "corridors": 3
+    },
+    "novi-sad-ranzirna": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "novo-selo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "nozrina": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "odzaci": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "odzaci-kalvarija": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "orlovat-stajaliste": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "orom": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "osipaonica": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "osipaonica-staj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "ostojicevo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "otanj": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "ovca": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "ovcar-banja": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "padej": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "palanka": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "palic": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "palilula": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "pancevacki-most": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "pancevo-glavna-stanica": {
+      "tier": 2,
+      "services": 36,
+      "corridors": 3
+    },
+    "pancevo-streliste": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 1
+    },
+    "pancevo-varos": {
+      "tier": 2,
+      "services": 32,
+      "corridors": 2
+    },
+    "pancevo-vojlovica": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 1
+    },
+    "pantelej": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "paracin": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "parage": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "pecenjevce": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "petlovaca": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "petrovac-glozan": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "petrovaradin": {
+      "tier": 2,
+      "services": 74,
+      "corridors": 3
+    },
+    "pinosava": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "piskanja": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "platicevo": {
+      "tier": 2,
+      "services": 8,
+      "corridors": 4
+    },
+    "pocekovina": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "podgorica": {
+      "tier": 1,
+      "services": 4,
+      "corridors": 3
+    },
+    "podrinjsko-novo-selo": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "podunavci": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "podvis": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "poljice": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "polumir": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "pozarevac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "pozega": {
+      "tier": 2,
+      "services": 26,
+      "corridors": 4
+    },
+    "prahovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "prahovo-pristaniste": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "priboj": {
+      "tier": 2,
+      "services": 12,
+      "corridors": 3
+    },
+    "priboj-lesk": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "pribojska-banja": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "prigrevica": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "prijepolje": {
+      "tier": 2,
+      "services": 10,
+      "corridors": 3
+    },
+    "prijepolje-teretna": {
+      "tier": 2,
+      "services": 10,
+      "corridors": 3
+    },
+    "prijevor": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "prnjavor-macvanski": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 4
+    },
+    "progorelica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "pukovac": {
+      "tier": 3,
+      "services": 22,
+      "corridors": 2
+    },
+    "pusto-polje": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "putinci": {
+      "tier": 3,
+      "services": 22,
+      "corridors": 2
+    },
+    "rabrovac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "raca": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "radalj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "radinac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "rajac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "rakovica": {
+      "tier": 2,
+      "services": 30,
+      "corridors": 4
+    },
+    "ralja": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "ralja-smederevska": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "raska": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "rasna": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "ratare": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "ratina": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "ratkovo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "razana": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "resnik": {
+      "tier": 3,
+      "services": 23,
+      "corridors": 2
+    },
+    "resnik-kragujevacki": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "rgoste": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "rgotina": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "ribari": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "ribnica-zlatiborska": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "ripanj": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "ripanj-kolonija": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "ripanj-tunel": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "ristanovica-polje": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "rogljevo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "roszke": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "rudnica": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "ruma": {
+      "tier": 2,
+      "services": 32,
+      "corridors": 4
+    },
+    "rvati": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "sabac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "sabac-triangla": {
+      "tier": 2,
+      "services": 2,
+      "corridors": 4
+    },
+    "samaila": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "samari": {
+      "tier": 4,
+      "services": 7,
+      "corridors": 1
+    },
+    "saraoci": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "sebes": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "sebesic": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "selacka-reka": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "senta": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "sevojno": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "sid": {
+      "tier": 3,
+      "services": 18,
+      "corridors": 2
+    },
+    "sikirica-ratari": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "sirca": {
+      "tier": 2,
+      "services": 8,
+      "corridors": 3
+    },
+    "skenderevo": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "skobalj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "slovac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "smederevo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "sokolovica": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "sombor": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 1
+    },
+    "sonta": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "sopot-kosmajski": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "sremska-mitrovica": {
+      "tier": 3,
+      "services": 24,
+      "corridors": 2
+    },
+    "sremski-karlovci": {
+      "tier": 2,
+      "services": 51,
+      "corridors": 2
+    },
+    "stalac": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "stapari": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "stara-pazova": {
+      "tier": 2,
+      "services": 79,
+      "corridors": 5
+    },
+    "staro-selo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "staro-trubarevo": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "stepanovicevo": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "stepojevac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "stevanac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "stitar": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "stopanja": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "strpci": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "subotica": {
+      "tier": 1,
+      "services": 67,
+      "corridors": 6
+    },
+    "subotica-javna-skladista": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "subotica-predgrade": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "sumarice": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "supovacki-most": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "susica": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "susulajka": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "sutomore": {
+      "tier": 2,
+      "services": 4,
+      "corridors": 3
+    },
+    "svetozar-miletic": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "svrljig": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "svrljiski-miljkovac": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "szeged": {
+      "tier": 1,
+      "services": 12,
+      "corridors": 1
+    },
+    "szentmihalytelek": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "tabakovac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "tabakovacka-reka": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "tamnic": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "tavankut": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "tesica": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "timok": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "tomasevac": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "tomica-brdo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "tominac": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "tosin-bunar": {
+      "tier": 2,
+      "services": 102,
+      "corridors": 7
+    },
+    "tps-novi-sad": {
+      "tier": 2,
+      "services": 59,
+      "corridors": 1
+    },
+    "trbusani": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "tripkova": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "trnavac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "trnjani": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "trstenik": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "trupale": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "tubici": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "uljma": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "umcari": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "usce": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "uzdin": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "uzice": {
+      "tier": 2,
+      "services": 18,
+      "corridors": 3
+    },
+    "uzice-teretna": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "uzici": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "valjevo": {
+      "tier": 2,
+      "services": 20,
+      "corridors": 3
+    },
+    "valjevski-gradac": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "velika-plana": {
+      "tier": 3,
+      "services": 10,
+      "corridors": 1
+    },
+    "velika-zupa": {
+      "tier": 4,
+      "services": 2,
+      "corridors": 1
+    },
+    "veliki-borak": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "veliko-orasje": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "veljkovo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "vinarci": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "vitanovac": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "vitkovac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "vladimirovac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "vlajkovac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "vlaole": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "vlaole-selo": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "vlasko-polje": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "vodanj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "voganj": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "vranesi": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "vranovo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "vratarnica": {
+      "tier": 4,
+      "services": 6,
+      "corridors": 1
+    },
+    "vrazogrnac": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 2
+    },
+    "vrba": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "vrbas-nova": {
+      "tier": 2,
+      "services": 39,
+      "corridors": 3
+    },
+    "vrbnica": {
+      "tier": 4,
+      "services": 2,
+      "corridors": 1
+    },
+    "vrcin": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "vreoci": {
+      "tier": 4,
+      "services": 1,
+      "corridors": 1
+    },
+    "vrnjacka-banja": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "vrsac": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "vrtiste": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "vuckovica": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "vukov-spomenik": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 2
+    },
+    "zablace": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "zagrade": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "zajecar": {
+      "tier": 3,
+      "services": 14,
+      "corridors": 2
+    },
+    "zavod": {
+      "tier": 4,
+      "services": 4,
+      "corridors": 1
+    },
+    "zednik": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 1
+    },
+    "zemun": {
+      "tier": 2,
+      "services": 70,
+      "corridors": 6
+    },
+    "zemunsko-polje": {
+      "tier": 2,
+      "services": 33,
+      "corridors": 2
+    },
+    "zivkovo": {
+      "tier": 3,
+      "services": 12,
+      "corridors": 1
+    },
+    "zlakusa": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "zlatibor": {
+      "tier": 3,
+      "services": 8,
+      "corridors": 1
+    },
+    "zmajevo": {
+      "tier": 3,
+      "services": 20,
+      "corridors": 1
+    },
+    "zrenjanin": {
+      "tier": 2,
+      "services": 12,
+      "corridors": 3
+    },
+    "zrenjanin-fabrika": {
+      "tier": 3,
+      "services": 4,
+      "corridors": 2
+    },
+    "zuce": {
+      "tier": 4,
+      "services": 0,
+      "corridors": 0
+    },
+    "zvornik": {
+      "tier": 2,
+      "services": 2,
+      "corridors": 3
+    },
+    "zvornik-novi": {
+      "tier": 2,
+      "services": 2,
+      "corridors": 4
+    }
+  }
+}

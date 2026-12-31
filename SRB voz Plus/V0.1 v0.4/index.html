@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+  <title>SRB Воз Plus 中文版 · V0.1 (v0.4)</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-root">
+    <!-- ==================== VIEW 1: MAP (地图) ==================== -->
+    <section id="viewMap" class="view">
+      <div id="osmMap" class="osm-map"></div>
+      <div id="mapNotice" class="map-notice hidden"></div>
+
+      <div class="map-top-bar">
+        <!-- Faithful SVG recreation of IMG_7187.jpeg: pitched-roof station house with chimney, dormer & 2 windows + door -->
+        <button id="btnMapNearest" class="glass-circle" type="button" title="定位最近车站" aria-label="定位最近车站">
+          <svg viewBox="0 0 100 84" class="icon-station-house" aria-hidden="true">
+            <rect x="65" y="10" width="9" height="12" fill="currentColor"/>
+            <polygon points="15,43 22,20 78,20 85,43" fill="currentColor"/>
+            <path d="M40,34 L50,27 L60,34 M42.5,33.5 L42.5,39.5 L57.5,39.5 L57.5,33.5" fill="none" stroke="#eef2ff" stroke-width="2.8" stroke-linejoin="miter" stroke-linecap="square"/>
+            <rect x="19" y="46.5" width="62" height="30" fill="currentColor"/>
+            <rect x="27" y="53" width="13" height="12" fill="#eef2ff"/>
+            <rect x="44.5" y="53" width="11" height="19" fill="#eef2ff"/>
+            <rect x="60" y="53" width="13" height="12" fill="#eef2ff"/>
+          </svg>
+        </button>
+
+        <div class="map-search-wrap">
+          <svg viewBox="0 0 24 24" class="search-icon" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input id="mapSearchInput" type="text" autocomplete="off" placeholder="搜索车站（sr-Latn / ASCII）">
+          <div id="mapSearchSug" class="suggestions glass-sug"></div>
+        </div>
+
+        <button id="btnSettingsMap" class="gear-btn" type="button" title="设置" aria-label="设置">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.2 7.2 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.49-.42h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.58.23-1.12.55-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.5.39 1.05.71 1.63.94l.36 2.54a.5.5 0 0 0 .49.42h3.84a.5.5 0 0 0 .49-.42l.36-2.54c.58-.23 1.12-.55 1.63-.94l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="map-right-rail">
+        <button id="btnMapLocate" class="glass-square" type="button" title="获取当前位置" aria-label="获取当前位置">
+          <svg viewBox="0 0 24 24" class="icon-pin" fill="currentColor" aria-hidden="true">
+            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>
+          </svg>
+        </button>
+
+        <button id="btnMapLayers" class="glass-square" type="button" title="图层与显示层级" aria-label="图层设置">
+          <svg viewBox="0 0 24 24" class="icon-blue" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M12 3 3 8l9 5 9-5-9-5Z"/>
+            <path d="m3 13 9 5 9-5"/>
+            <path d="m3 17.5 9 4.5 9-4.5"/>
+          </svg>
+        </button>
+
+        <div class="zoom-stack">
+          <button id="btnZoomIn" class="glass-circle sm" type="button" aria-label="放大">＋</button>
+          <button id="btnZoomOut" class="glass-circle sm" type="button" aria-label="缩小">－</button>
+        </div>
+      </div>
+
+      <div id="mapToast" class="map-toast">正在准备 OSM 地图…</div>
+    </section>
+
+    <!-- ==================== VIEW 2: SEARCH (查票主界面) ==================== -->
+    <section id="viewSearch" class="view active">
+      <div class="hero-header">
+        <div class="hero-inner">
+          <div class="hero-top">
+            <div class="brand">
+              <span class="brand-main">SRB Воз <em class="brand-plus">Plus</em></span>
+              <span class="brand-cn">中文版</span>
+            </div>
+            <button id="btnSettingsSearch" class="gear-btn light" type="button" title="设置" aria-label="设置">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.2 7.2 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.49-.42h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.58.23-1.12.55-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.5.39 1.05.71 1.63.94l.36 2.54a.5.5 0 0 0 .49.42h3.84a.5.5 0 0 0 .49-.42l.36-2.54c.58-.23 1.12-.55 1.63-.94l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="trip-pills">
+            <button id="tripOneway" class="trip-pill active" type="button">单程</button>
+            <button id="tripRound" class="trip-pill" type="button">往返</button>
+          </div>
+
+          <div class="glass-field" data-field="from">
+            <svg viewBox="0 0 24 24" class="field-icon" fill="none" stroke="currentColor" stroke-width="1.9">
+              <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+            <div class="field-body">
+              <span class="field-kicker">出发</span>
+              <input id="fromInput" type="text" autocomplete="off" placeholder="Beograd centar">
+            </div>
+            <button id="btnSwap" class="swap-inline" type="button" title="交换出发与到达站">⇅</button>
+            <div id="fromSug" class="suggestions glass-sug" role="listbox" aria-label="出发站联想"></div>
+          </div>
+
+          <div class="glass-field sky" data-field="to">
+            <svg viewBox="0 0 24 24" class="field-icon" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+              <path d="M5 3v18"/>
+              <path d="M5 4h11l-2 4 2 4H5"/>
+            </svg>
+            <div class="field-body">
+              <span class="field-kicker">到达</span>
+              <input id="toInput" type="text" autocomplete="off" placeholder="Lapovo / Novi Sad">
+            </div>
+            <div id="toSug" class="suggestions glass-sug" role="listbox" aria-label="到达站联想"></div>
+          </div>
+
+          <div class="glass-field time-card">
+            <svg viewBox="0 0 24 24" class="field-icon" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18"/>
+            </svg>
+            <div class="field-body">
+              <span class="field-kicker">时间</span>
+              <div class="date-row">
+                <span id="queryDateDisplay" class="date-text"></span>
+                <input id="queryDate" class="date-native" type="date" aria-label="出发日期">
+              </div>
+            </div>
+          </div>
+
+          <div id="returnDateWrap" class="glass-field time-card hidden">
+            <svg viewBox="0 0 24 24" class="field-icon" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18"/>
+            </svg>
+            <div class="field-body">
+              <span class="field-kicker">返程日期</span>
+              <input id="returnDate" class="date-plain" type="date" aria-label="返程日期">
+            </div>
+          </div>
+
+          <div class="hero-bottom-row">
+            <div class="seat-group" role="group" aria-label="席别筛选">
+              <button id="seat1Btn" class="seat-pill" type="button">一等座</button>
+              <button id="seat2Btn" class="seat-pill active" type="button">二等座</button>
+            </div>
+            <button id="btnSearchSubmit" class="search-go-btn" type="button">查询车次</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-body-spacer">
+        <section id="loaderFallback" class="fallback-card hidden">
+          <strong>无法自动读取本地 JSON</strong>
+          <p>请确认已解压完整目录（含 <code>data/*.js</code>），或手动选择 <code>data/</code> 中的 JSON 文件：</p>
+          <label class="pill-action">
+            选择 data/*.json
+            <input id="manualFileInput" type="file" accept=".json" multiple hidden>
+          </label>
+          <div id="fallbackError" class="hint"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2B: DEDICATED RESULTS PAGE (IMG_7102 背景) ==================== -->
+    <section id="viewResults" class="view results-page">
+      <div class="results-topbar">
+        <button id="btnBackToSearch" class="back-btn" type="button" aria-label="返回查询">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6"/>
+          </svg>
+          <span>返回</span>
+        </button>
+        <div class="results-route-title" id="resultsRouteTitle">查询结果</div>
+        <button id="btnSettingsResults" class="gear-btn results-gear" type="button" title="设置" aria-label="设置">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.2 7.2 0 0 0-1.63-.94l-.36-2.54a.5.5 0 0 0-.49-.42h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.58.23-1.12.55-1.63.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.5.39 1.05.71 1.63.94l.36 2.54a.5.5 0 0 0 .49.42h3.84a.5.5 0 0 0 .49-.42l.36-2.54c.58-.23 1.12-.55 1.63-.94l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="results-scroll">
+        <div class="results-inner">
+          <div id="holidayBanner" class="holiday-banner hidden"></div>
+          <div id="summaryBar" class="summary-bar hidden"></div>
+          <main id="results"></main>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: NEWS PLACEHOLDER ==================== -->
+    <section id="viewNews" class="view">
+      <div class="news-placeholder">
+        <div class="glass-empty-card">
+          <svg viewBox="0 0 24 24" class="news-icon" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+          </svg>
+          <h2>新闻模块暂未接入</h2>
+          <p>按当前 V0.1（内部 v0.4）规划，此页面暂留空，后续版本再接入铁路动态与通告。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOTTOM FLOATING 3-PILL NAV ==================== -->
+    <nav class="bottom-nav" aria-label="主导航">
+      <button id="navMap" class="nav-pill" type="button" title="地图" aria-label="地图">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3 6.2 8.5 4l7 2.4L21 4v13.8L15.5 20l-7-2.4L3 20V6.2zm6.5-.2v9.9l5 1.7V7.7l-5-1.7z"/>
+        </svg>
+      </button>
+      <button id="navSearch" class="nav-pill active" type="button" title="时刻表与查票" aria-label="时刻表">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M4 5h16"/>
+          <path d="M4 5v14"/>
+          <path d="M8.5 9v6"/>
+          <path d="M12.5 9v9"/>
+          <path d="M16.5 9v10"/>
+        </svg>
+      </button>
+      <button id="navNews" class="nav-pill" type="button" title="新闻（暂未接入）" aria-label="新闻">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- ==================== BACKDROP & DRAWERS ==================== -->
+    <div id="modalBackdrop" class="modal-backdrop"></div>
+
+    <!-- Map Layers Glass Drawer -->
+    <aside id="layerDrawer" class="glass-drawer" aria-label="地图图层设置">
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <h3>地图图层与层级</h3>
+        <button id="btnCloseLayers" class="drawer-close" type="button">×</button>
+      </div>
+      <div id="osmStatus" class="drawer-sub">等待拉取 OSM 铁路与站点数据…</div>
+
+      <div class="drawer-legend">
+        <span><i class="ld t1"></i>总站 (T1)</span>
+        <span><i class="ld t2"></i>大型 (T2)</span>
+        <span><i class="ld t3"></i>普通 (T3)</span>
+        <span><i class="ld t4"></i>小型 (T4)</span>
+      </div>
+
+      <div class="drawer-row">
+        <label for="layerBaseSelect">底图样式</label>
+        <select id="layerBaseSelect" class="ctrl-select">
+          <option value="osm">OpenStreetMap 标准</option>
+          <option value="arcgis">ArcGIS 浅灰底图</option>
+        </select>
+      </div>
+
+      <label class="drawer-check"><input type="checkbox" id="chkToggleRail" checked> 显示蓝色高亮铁路（含虚线窄轨）</label>
+      <label class="drawer-check"><input type="checkbox" id="chkToggleMinor"> 低缩放也显示小型站点</label>
+      <label class="drawer-check"><input type="checkbox" id="chkToggleUser" checked> 显示当前位置点与精度圈</label>
+      <label class="drawer-check"><input type="checkbox" id="chkOpenRailway"> 叠加 OpenRailwayMap 轨道路网</label>
+
+      <div class="drawer-actions">
+        <button id="btnReloadOsm" class="drawer-btn primary" type="button">刷新 OSM</button>
+        <button id="btnResetMap" class="drawer-btn" type="button">回中</button>
+      </div>
+    </aside>
+
+    <!-- Settings Glass Drawer (official version: dev time-override removed) -->
+    <aside id="settingsDrawer" class="glass-drawer" aria-label="应用设置">
+      <div class="drawer-handle"></div>
+      <div class="drawer-head">
+        <h3>设置 · V0.1（内部 v0.4）</h3>
+        <button id="btnCloseSettings" class="drawer-close" type="button">×</button>
+      </div>
+
+      <div class="drawer-group" style="border-top:none;padding-top:0;margin-top:0;">
+        <div class="drawer-group-title">车次显示选项</div>
+        <label class="drawer-check"><input type="checkbox" id="chkShowDone" checked> 显示已到达终点的车次</label>
+        <label class="drawer-check"><input type="checkbox" id="chkShowInactive"> 显示非运行日 / 停运车次</label>
+      </div>
+
+      <div class="drawer-group">
+        <div class="drawer-group-title">可选站点汉化包（不改动原始数据）</div>
+        <div class="drawer-actions">
+          <label class="drawer-btn primary">
+            导入汉化包 (.json)
+            <input id="zhPackInput" type="file" accept=".json" hidden>
+          </label>
+          <button id="btnClearZhPack" class="drawer-btn" type="button">恢复原名</button>
+        </div>
+        <div id="zhPackStatus" class="drawer-sub" style="margin-top:6px;">未加载汉化包（当前保持官方 sr-Latn 原名）。</div>
+      </div>
+
+      <div class="drawer-group">
+        <div class="drawer-group-title">自定义坐标导入（可选）</div>
+        <label class="drawer-btn" style="display:inline-flex;">
+          导入完整坐标 CSV/JSON
+          <input id="coordImportInput" type="file" accept=".csv,.json" hidden>
+        </label>
+        <div id="coordImportStatus" class="drawer-sub" style="margin-top:4px;">默认使用实时 Overpass API 路网与内置 49 站骨架。</div>
+      </div>
+
+      <details class="drawer-diag">
+        <summary>数据与版本诊断信息</summary>
+        <ul id="diagList"></ul>
+      </details>
+    </aside>
+  </div>
+
+  <!-- Local JS data wrappers (file:// friendly, zero CORS block; original stations untouched) -->
+  <script src="./data/stations.js"></script>
+  <script src="./data/timetable.js"></script>
+  <script src="./data/meta.js"></script>
+  <script src="./data/coords.js"></script>
+
+  <!-- Leaflet 1.9.4 CDN (online required for OSM map & Overpass API) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Modular app scripts -->
+  <script src="./js/config.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/data-loader.js"></script>
+  <script src="./js/calendar.js"></script>
+  <script src="./js/status.js"></script>
+  <script src="./js/search.js"></script>
+  <script src="./js/geo.js"></script>
+  <script src="./js/map.js"></script>
+  <script src="./js/ui.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

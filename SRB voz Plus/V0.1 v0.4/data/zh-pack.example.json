@@ -1,0 +1,7 @@
+{
+  "_comment": "可选站点汉化包模板。可在右上角设置(⚙️)中导入，不会修改原始 data/stations.json。",
+  "_format": "键为 stations.json 中的 station_id，值为自定义中文显示名",
+  "stations": {
+    "beograd-centar": "贝尔格莱德中央站（示例，可自行删除或扩充）"
+  }
+}
